@@ -1,18 +1,24 @@
-/* Charte du portfolio : les couleurs sont centralisees dans des variables */
+/* Ma charte : bleu nuit, indigo et une touche orange.
+   Toutes les couleurs sont dans des variables, comme vu en cours. */
 :root {
-  --couleur-principale: #1b7ebe;
-  --couleur-texte: #16233a;
-  --couleur-fond: #f4f8fc;
+  --couleur-nuit: #1e1b4b;
+  --couleur-principale: #4f46e5;
+  --couleur-principale-foncee: #4338ca;
+  --couleur-accent: #f97316;
+  --couleur-texte: #23202e;
+  --couleur-fond: #faf9f6;
   --couleur-carte: #ffffff;
-  --couleur-bordure: #d5e3f0;
+  --couleur-bordure: #e4e1f2;
+  --couleur-douce: #eef2ff;
 }
 
-/* Mode sombre : active plus tard par le bouton JavaScript */
+/* Mode sombre : le bouton JavaScript ajoute la classe sombre au body */
 body.sombre {
-  --couleur-texte: #f4f8fc;
-  --couleur-fond: #16233a;
-  --couleur-carte: #1f3152;
-  --couleur-bordure: #33507c;
+  --couleur-texte: #f2f1fa;
+  --couleur-fond: #17141f;
+  --couleur-carte: #221e30;
+  --couleur-bordure: #3a3450;
+  --couleur-douce: #2c2745;
 }
 
 * {
@@ -21,27 +27,35 @@ body.sombre {
 
 body {
   margin: 0;
-  font-family: Arial, sans-serif;
+  font-family: "Segoe UI", Arial, sans-serif;
   color: var(--couleur-texte);
   background-color: var(--couleur-fond);
   line-height: 1.6;
 }
 
-/* En-tete : nom a gauche, menu a droite, centres verticalement */
+/* En-tête bleu nuit : le nom à gauche, le menu et le bouton à droite */
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 32px;
-  background-color: var(--couleur-carte);
-  border-bottom: 1px solid var(--couleur-bordure);
+  gap: 20px;
+  padding: 14px 32px;
+  background-color: var(--couleur-nuit);
 }
 
 .logo {
   margin: 0;
   font-size: 20px;
   font-weight: bold;
-  color: var(--couleur-principale);
+  color: #ffffff;
+}
+
+.logo:hover {
+  color: #ffffff;
+}
+
+.point {
+  color: var(--couleur-accent);
 }
 
 nav ul {
@@ -53,82 +67,183 @@ nav ul {
 }
 
 nav a {
-  color: var(--couleur-texte);
+  color: #d9d6f5;
   text-decoration: none;
   font-weight: bold;
 }
 
 nav a:hover {
-  color: var(--couleur-principale);
+  color: var(--couleur-accent);
 }
 
 main {
-  max-width: 900px;
+  max-width: 960px;
   margin: 0 auto;
-  padding: 32px 20px;
+  padding: 36px 20px;
 }
 
 h1 {
-  color: var(--couleur-principale);
-  font-size: 36px;
+  font-size: 38px;
+  margin: 8px 0 16px 0;
 }
 
 h2 {
-  color: var(--couleur-principale);
+  font-size: 24px;
+  margin-bottom: 16px;
 }
 
-/* Cartes projets : le box model en action */
-.projet {
+.intro {
+  margin-bottom: 28px;
+}
+
+/* Présentation : le texte et l'illustration côte à côte avec Flexbox */
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 36px;
   background-color: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
-  border-radius: 12px;
-  padding: 20px;
-  margin-bottom: 20px;
+  border-left: 6px solid var(--couleur-accent);
+  border-radius: 16px;
+  padding: 32px;
 }
 
-.technologies {
+.presentation-texte {
+  flex: 1;
+}
+
+.sous-titre {
+  margin: 0;
   font-weight: bold;
   color: var(--couleur-principale);
 }
 
-/* Formulaire de contact : champs empiles en colonne */
+.surligne {
+  background-color: var(--couleur-douce);
+  border-radius: 8px;
+  padding: 0 8px;
+}
+
+.illustration {
+  width: 180px;
+  height: 180px;
+}
+
+/* Compétences : des étiquettes qui passent à la ligne si besoin */
+.competences {
+  margin-top: 40px;
+}
+
+.competences-liste {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.competences-liste li {
+  background-color: var(--couleur-douce);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: bold;
+}
+
+/* Cartes projets */
+.card {
+  background-color: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 16px;
+  color: var(--couleur-texte);
+}
+
+.image-projet {
+  display: block;
+  width: 100%;
+  border-radius: 16px 16px 0 0;
+}
+
+.card-title {
+  font-size: 21px;
+}
+
+.technologies {
+  background-color: #fff3e8;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #9a4a12;
+}
+
+body.sombre .technologies {
+  background-color: #3a2a1c;
+  color: #ffb37a;
+}
+
+/* Boutons Bootstrap aux couleurs du site */
+.btn-primary {
+  background-color: var(--couleur-principale);
+  border-color: var(--couleur-principale);
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: var(--couleur-principale-foncee);
+  border-color: var(--couleur-principale-foncee);
+}
+
+/* Formulaire de contact : les champs empilés en colonne */
 form {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  max-width: 500px;
-}
-
-input, textarea {
-  padding: 10px;
+  max-width: 540px;
+  background-color: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
-  border-radius: 8px;
-  font-family: Arial, sans-serif;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 36px;
 }
 
-button {
+form button {
   align-self: flex-end;
-  padding: 10px 24px;
-  border: none;
-  border-radius: 8px;
-  background-color: var(--couleur-principale);
-  color: #ffffff;
-  font-weight: bold;
-  cursor: pointer;
 }
 
-button:hover {
-  opacity: 0.85;
+.list-group-item {
+  background-color: var(--couleur-carte);
+  border-color: var(--couleur-bordure);
+  color: var(--couleur-texte);
+}
+
+.list-group-item a {
+  color: var(--couleur-principale);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+body.sombre .form-control {
+  background-color: var(--couleur-carte);
+  border-color: var(--couleur-bordure);
+  color: var(--couleur-texte);
 }
 
 footer {
-  padding: 20px;
+  margin-top: 48px;
+  padding: 22px;
   text-align: center;
-  border-top: 1px solid var(--couleur-bordure);
+  background-color: var(--couleur-nuit);
+  color: #d9d6f5;
 }
 
-/* Adaptation mobile : le menu passe sous le nom */
-@media (max-width: 600px) {
+footer p {
+  margin: 0;
+}
+
+/* Adaptation mobile : tout passe en colonne */
+@media (max-width: 700px) {
   header {
     flex-direction: column;
     gap: 12px;
@@ -138,26 +253,12 @@ footer {
     flex-wrap: wrap;
     justify-content: center;
   }
-  h1 {
-    font-size: 28px;
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
   }
-}
-
-/* Cartes et listes Bootstrap en mode sombre */
-body.sombre .card, body.sombre .list-group-item {
-  background-color: var(--couleur-carte);
-  color: var(--couleur-texte);
-}
-
-body.sombre .form-control {
-  background-color: var(--couleur-carte);
-  color: var(--couleur-texte);
-}
-
-/* Illustration de la page accueil */
-.illustration {
-  display: block;
-  width: 180px;
-  height: 180px;
-  margin: 20px 0;
+  h1 {
+    font-size: 30px;
+  }
 }

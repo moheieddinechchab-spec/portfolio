@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="navbar navbar-expand-lg">
-    <a class="navbar-brand logo" href="index.html">Moheiedine Ech-Chab</a>
+    <a class="navbar-brand logo" href="index.html">Moheiedine<span class="point">.</span> Ech-Chab</a>
     <nav>
       <ul class="navbar-nav">
         <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
@@ -17,28 +17,33 @@
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <button id="bouton-theme" class="btn btn-outline-primary" type="button">Mode sombre</button>
+    <button id="bouton-theme" class="btn btn-outline-light bouton-theme" type="button">Mode sombre</button>
   </header>
   <main class="container">
     <section class="presentation">
-      <h1>Moheiedine Ech-Chab</h1>
-      <p>Étudiant en première année de licence informatique, groupe Intelligence Artificielle.</p>
-      <p>Je découvre le développement web, Linux et la programmation, et je construis ce portfolio pour présenter mes projets.</p>
+      <div class="presentation-texte">
+        <p class="sous-titre">Bachelor 1 - Intelligence artificielle</p>
+        <h1>Salut, moi c'est <span class="surligne">Moheiedine</span></h1>
+        <p>Je suis en première année de licence informatique à Paris. Je débute, mais j'aime bien comprendre comment les choses marchent : un site, un serveur, un conteneur...</p>
+        <p>En ce moment, je travaille surtout sur Linux, Docker et le développement web. Ce portfolio, c'est là où je range ce que je construis au fur et à mesure.</p>
+        <a class="btn btn-primary" href="projets.html">Voir mes projets</a>
+      </div>
       <img class="illustration" src="assets/illustration.svg" alt="Illustration de Moheiedine Ech-Chab">
-      <a class="btn btn-primary" href="projets.html">Voir mes projets</a>
     </section>
     <section class="competences">
-      <h2>Ce que je sais faire</h2>
-      <ul class="list-group">
-        <li class="list-group-item">HTML et CSS</li>
-        <li class="list-group-item">Linux et Docker</li>
-        <li class="list-group-item">Git et GitHub</li>
-        <li class="list-group-item">Algorithmique et programmation C</li>
+      <h2>Ce que j'apprends en ce moment</h2>
+      <ul class="competences-liste">
+        <li>HTML et CSS</li>
+        <li>Bootstrap</li>
+        <li>Linux et Docker</li>
+        <li>Git et GitHub</li>
+        <li>Algorithmique et programmation C</li>
+        <li>Bases de données</li>
       </ul>
     </section>
   </main>
   <footer>
-    <p>Copyright 2026 Moheiedine Ech-Chab</p>
+    <p>Moheiedine Ech-Chab - portfolio fait en HTML, CSS, Bootstrap et JavaScript</p>
   </footer>
   <script src="js/script.js" defer></script>
 </body>

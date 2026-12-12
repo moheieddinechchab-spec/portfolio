@@ -9,7 +9,7 @@
 </head>
 <body>
   <header class="navbar navbar-expand-lg">
-    <a class="navbar-brand logo" href="index.html">Moheiedine Ech-Chab</a>
+    <a class="navbar-brand logo" href="index.html">Moheiedine<span class="point">.</span> Ech-Chab</a>
     <nav>
       <ul class="navbar-nav">
         <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
@@ -17,27 +17,32 @@
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <button id="bouton-theme" class="btn btn-outline-primary" type="button">Mode sombre</button>
+    <button id="bouton-theme" class="btn btn-outline-light bouton-theme" type="button">Mode sombre</button>
   </header>
   <main class="container">
     <section class="projets">
       <h1>Mes projets</h1>
+      <p class="intro">Deux projets faits pendant ce semestre, un en équipe et un tout seul.</p>
       <div class="row">
         <article class="col-sm-12 col-md-6 mb-4">
           <div class="card h-100">
+            <img class="image-projet" src="assets/projet-linux.svg" alt="Terminal Linux avec un script de déploiement et des conteneurs Docker">
             <div class="card-body">
               <h2 class="card-title">Site web avec Linux et Docker</h2>
-              <p class="card-text">Déploiement en équipe : un site statique avec GitHub, un conteneur Docker et des scripts Bash de déploiement et de statistiques.</p>
-              <p class="technologies">Technologies : Linux, Docker, Bash, Git, GitHub, HTML</p>
+              <p class="card-text">Projet en équipe : on a mis un site statique dans un conteneur Docker, avec un script pour le déployer et un autre pour les statistiques. Moi, je me suis occupé du site et du script de déploiement.</p>
+              <p class="card-text">Ce que j'ai appris : travailler avec Git en équipe, les branches et les pull requests.</p>
+              <p class="technologies">Linux - Docker - Bash - Git - GitHub - HTML</p>
             </div>
           </div>
         </article>
         <article class="col-sm-12 col-md-6 mb-4">
           <div class="card h-100">
+            <img class="image-projet" src="assets/projet-portfolio.svg" alt="Fenêtre de navigateur avec la page d'accueil du portfolio">
             <div class="card-body">
               <h2 class="card-title">Portfolio personnel</h2>
-              <p class="card-text">Site personnel en trois pages pour présenter mon parcours, mes compétences et mes projets, avec un formulaire de contact.</p>
-              <p class="technologies">Technologies : HTML, CSS, Bootstrap, JavaScript</p>
+              <p class="card-text">Le site que vous êtes en train de regarder : trois pages, une barre de navigation, un formulaire de contact et un bouton pour passer en mode sombre.</p>
+              <p class="card-text">Ce que j'ai appris : le HTML sémantique, Flexbox et la grille Bootstrap.</p>
+              <p class="technologies">HTML - CSS - Bootstrap - JavaScript</p>
             </div>
           </div>
         </article>
@@ -45,7 +50,7 @@
     </section>
   </main>
   <footer>
-    <p>Copyright 2026 Moheiedine Ech-Chab</p>
+    <p>Moheiedine Ech-Chab - portfolio fait en HTML, CSS, Bootstrap et JavaScript</p>
   </footer>
   <script src="js/script.js" defer></script>
 </body>
