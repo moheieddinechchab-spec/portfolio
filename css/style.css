@@ -1,0 +1,163 @@
+/* Charte du portfolio : les couleurs sont centralisees dans des variables */
+:root {
+  --couleur-principale: #1b7ebe;
+  --couleur-texte: #16233a;
+  --couleur-fond: #f4f8fc;
+  --couleur-carte: #ffffff;
+  --couleur-bordure: #d5e3f0;
+}
+
+/* Mode sombre : active plus tard par le bouton JavaScript */
+body.sombre {
+  --couleur-texte: #f4f8fc;
+  --couleur-fond: #16233a;
+  --couleur-carte: #1f3152;
+  --couleur-bordure: #33507c;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--couleur-texte);
+  background-color: var(--couleur-fond);
+  line-height: 1.6;
+}
+
+/* En-tete : nom a gauche, menu a droite, centres verticalement */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: var(--couleur-carte);
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--couleur-principale);
+}
+
+nav ul {
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  color: var(--couleur-texte);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--couleur-principale);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+h1 {
+  color: var(--couleur-principale);
+  font-size: 36px;
+}
+
+h2 {
+  color: var(--couleur-principale);
+}
+
+/* Cartes projets : le box model en action */
+.projet {
+  background-color: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.technologies {
+  font-weight: bold;
+  color: var(--couleur-principale);
+}
+
+/* Formulaire de contact : champs empiles en colonne */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  align-self: flex-end;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--couleur-principale);
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid var(--couleur-bordure);
+}
+
+/* Adaptation mobile : le menu passe sous le nom */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+  }
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  h1 {
+    font-size: 28px;
+  }
+}
+
+/* Cartes et listes Bootstrap en mode sombre */
+body.sombre .card, body.sombre .list-group-item {
+  background-color: var(--couleur-carte);
+  color: var(--couleur-texte);
+}
+
+body.sombre .form-control {
+  background-color: var(--couleur-carte);
+  color: var(--couleur-texte);
+}
+
+/* Illustration de la page accueil */
+.illustration {
+  display: block;
+  width: 180px;
+  height: 180px;
+  margin: 20px 0;
+}
