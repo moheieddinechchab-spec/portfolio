@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Moheiedine Ech-Chab - Portfolio</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <header class="navbar navbar-expand-lg">
@@ -17,26 +17,36 @@
         <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
       </ul>
     </nav>
-    <button id="bouton-theme" class="btn btn-outline-light bouton-theme" type="button">Mode sombre</button>
+    <button id="bouton-theme" class="btn bouton-theme" type="button">Mode sombre</button>
   </header>
   <main class="container">
     <section class="presentation">
-      <img class="illustration" src="assets/illustration.svg" alt="Illustration de Moheiedine Ech-Chab">
-      <p class="sous-titre">Bachelor 1 - Intelligence artificielle</p>
-      <h1>Salut, moi c'est <span class="surligne">Moheiedine</span></h1>
-      <p>Je suis en première année de licence informatique à Paris. Je débute, mais j'aime bien comprendre comment les choses marchent : un site, un serveur, un conteneur...</p>
-      <p>En ce moment, je travaille surtout sur Linux, Docker et le développement web. Ce portfolio, c'est là où je range ce que je construis au fur et à mesure.</p>
-      <a class="btn btn-primary" href="projets.html">Voir mes projets</a>
+      <div class="presentation-texte">
+        <p class="sous-titre">Bachelor 1 - Intelligence artificielle</p>
+        <h1>Salut, moi c'est <span class="surligne">Moheiedine</span></h1>
+        <p>Je suis en première année de licence informatique à Paris. Je débute, mais j'aime bien comprendre comment les choses marchent : un site, un serveur, un conteneur...</p>
+        <p>En ce moment, je travaille surtout sur Linux, Docker et le développement web. Ce portfolio, c'est là où je range ce que je construis au fur et à mesure.</p>
+        <a class="btn btn-primary" href="projets.html">Voir mes projets</a>
+        <a class="btn bouton-secondaire" href="contact.html">Me contacter</a>
+      </div>
+      <aside class="carte-infos">
+        <img class="illustration" src="assets/illustration.svg" alt="Illustration de Moheiedine Ech-Chab">
+        <ul>
+          <li><strong>Formation</strong> Bachelor 1 IA</li>
+          <li><strong>Ville</strong> Paris</li>
+          <li><strong>Projets</strong> 2 en ligne</li>
+        </ul>
+      </aside>
     </section>
     <section class="competences">
       <h2>Ce que j'apprends en ce moment</h2>
       <ul class="competences-liste">
-        <li>HTML et CSS</li>
-        <li>Bootstrap</li>
-        <li>Linux et Docker</li>
-        <li>Git et GitHub</li>
-        <li>Algorithmique et programmation C</li>
-        <li>Bases de données</li>
+        <li><span>HTML et CSS</span><span class="niveau">En cours</span></li>
+        <li><span>Bootstrap</span><span class="niveau">En cours</span></li>
+        <li><span>Linux et Docker</span><span class="niveau">En cours</span></li>
+        <li><span>Git et GitHub</span><span class="niveau">Débutant</span></li>
+        <li><span>Algorithmique et programmation C</span><span class="niveau">Débutant</span></li>
+        <li><span>Bases de données</span><span class="niveau">Débutant</span></li>
       </ul>
     </section>
   </main>
