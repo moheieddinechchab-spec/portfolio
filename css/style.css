@@ -1,24 +1,24 @@
-/* Ma charte : bleu nuit, indigo et une touche orange.
+/* Ma charte : vert fonce et beige, un style calme.
    Toutes les couleurs sont dans des variables, comme vu en cours. */
 :root {
-  --couleur-nuit: #1e1b4b;
-  --couleur-principale: #4f46e5;
-  --couleur-principale-foncee: #4338ca;
-  --couleur-accent: #f97316;
-  --couleur-texte: #23202e;
-  --couleur-fond: #faf9f6;
-  --couleur-carte: #ffffff;
-  --couleur-bordure: #e4e1f2;
-  --couleur-douce: #eef2ff;
+  --couleur-verte: #1f3d2b;
+  --couleur-principale: #2f6b4f;
+  --couleur-principale-foncee: #24573f;
+  --couleur-accent: #c99a5c;
+  --couleur-texte: #26302a;
+  --couleur-fond: #f4efe6;
+  --couleur-carte: #fffdf8;
+  --couleur-bordure: #ddd2bd;
+  --couleur-douce: #e9eedd;
 }
 
 /* Mode sombre : le bouton JavaScript ajoute la classe sombre au body */
 body.sombre {
-  --couleur-texte: #f2f1fa;
-  --couleur-fond: #17141f;
-  --couleur-carte: #221e30;
-  --couleur-bordure: #3a3450;
-  --couleur-douce: #2c2745;
+  --couleur-texte: #f0ead9;
+  --couleur-fond: #16211a;
+  --couleur-carte: #1f2d23;
+  --couleur-bordure: #3c4a3a;
+  --couleur-douce: #2a3a2c;
 }
 
 * {
@@ -33,25 +33,25 @@ body {
   line-height: 1.6;
 }
 
-/* En-tête bleu nuit : le nom à gauche, le menu et le bouton à droite */
+/* En-tete vert fonce : le nom a gauche, le menu et le bouton a droite */
 header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
   padding: 14px 32px;
-  background-color: var(--couleur-nuit);
+  background-color: var(--couleur-verte);
 }
 
 .logo {
   margin: 0;
   font-size: 20px;
   font-weight: bold;
-  color: #ffffff;
+  color: #f4efe6;
 }
 
 .logo:hover {
-  color: #ffffff;
+  color: #f4efe6;
 }
 
 .point {
@@ -67,7 +67,7 @@ nav ul {
 }
 
 nav a {
-  color: #d9d6f5;
+  color: #d8e2d0;
   text-decoration: none;
   font-weight: bold;
 }
@@ -79,11 +79,11 @@ nav a:hover {
 main {
   max-width: 960px;
   margin: 0 auto;
-  padding: 36px 20px;
+  padding: 40px 20px;
 }
 
 h1 {
-  font-size: 38px;
+  font-size: 40px;
   margin: 8px 0 16px 0;
 }
 
@@ -96,24 +96,29 @@ h2 {
   margin-bottom: 28px;
 }
 
-/* Présentation : le texte et l'illustration côte à côte avec Flexbox */
+/* Presentation centree : illustration, titre, texte, bouton */
 .presentation {
-  display: flex;
-  align-items: center;
-  gap: 36px;
+  text-align: center;
   background-color: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
-  border-left: 6px solid var(--couleur-accent);
+  border-top: 6px solid var(--couleur-principale);
   border-radius: 16px;
-  padding: 32px;
+  padding: 40px 32px;
 }
 
-.presentation-texte {
-  flex: 1;
+.presentation p {
+  max-width: 640px;
+  margin: 0 auto 16px auto;
+}
+
+.illustration {
+  display: block;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto 20px auto;
 }
 
 .sous-titre {
-  margin: 0;
   font-weight: bold;
   color: var(--couleur-principale);
 }
@@ -124,19 +129,16 @@ h2 {
   padding: 0 8px;
 }
 
-.illustration {
-  width: 180px;
-  height: 180px;
-}
-
-/* Compétences : des étiquettes qui passent à la ligne si besoin */
+/* Competences : des etiquettes centrees qui passent a la ligne */
 .competences {
-  margin-top: 40px;
+  margin-top: 44px;
+  text-align: center;
 }
 
 .competences-liste {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   margin: 0;
   padding: 0;
@@ -151,36 +153,54 @@ h2 {
   font-weight: bold;
 }
 
-/* Cartes projets */
-.card {
+/* Projets : de grandes cartes, image a gauche et texte a droite */
+.projets h1, .projets .intro {
+  text-align: center;
+}
+
+.carte-projet {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   background-color: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
   border-radius: 16px;
   color: var(--couleur-texte);
+  padding: 20px;
+  gap: 24px;
 }
 
 .image-projet {
   display: block;
-  width: 100%;
-  border-radius: 16px 16px 0 0;
+  width: 42%;
+  border-radius: 12px;
+}
+
+.carte-projet .card-body {
+  flex: 1;
+  padding: 0;
 }
 
 .card-title {
-  font-size: 21px;
+  font-size: 23px;
+  color: var(--couleur-verte);
+}
+
+body.sombre .card-title {
+  color: var(--couleur-texte);
 }
 
 .technologies {
-  background-color: #fff3e8;
+  background-color: var(--couleur-douce);
   border-radius: 10px;
   padding: 8px 12px;
   font-size: 14px;
   font-weight: bold;
-  color: #9a4a12;
+  color: var(--couleur-principale-foncee);
 }
 
 body.sombre .technologies {
-  background-color: #3a2a1c;
-  color: #ffb37a;
+  color: #b9d3ae;
 }
 
 /* Boutons Bootstrap aux couleurs du site */
@@ -195,27 +215,37 @@ body.sombre .technologies {
   border-color: var(--couleur-principale-foncee);
 }
 
-/* Formulaire de contact : les champs empilés en colonne */
+/* Contact : titre centre, formulaire centre */
+.contact h1, .contact .intro, .contact h2 {
+  text-align: center;
+}
+
 form {
   display: flex;
   flex-direction: column;
   gap: 12px;
   max-width: 540px;
+  margin: 0 auto 36px auto;
   background-color: var(--couleur-carte);
   border: 1px solid var(--couleur-bordure);
   border-radius: 16px;
   padding: 24px;
-  margin-bottom: 36px;
 }
 
 form button {
   align-self: flex-end;
 }
 
+.list-group {
+  max-width: 540px;
+  margin: 0 auto;
+}
+
 .list-group-item {
   background-color: var(--couleur-carte);
   border-color: var(--couleur-bordure);
   color: var(--couleur-texte);
+  text-align: center;
 }
 
 .list-group-item a {
@@ -234,8 +264,8 @@ footer {
   margin-top: 48px;
   padding: 22px;
   text-align: center;
-  background-color: var(--couleur-nuit);
-  color: #d9d6f5;
+  background-color: var(--couleur-verte);
+  color: #d8e2d0;
 }
 
 footer p {
@@ -254,9 +284,13 @@ footer p {
     justify-content: center;
   }
   .presentation {
+    padding: 28px 20px;
+  }
+  .carte-projet {
     flex-direction: column;
-    text-align: center;
-    padding: 24px;
+  }
+  .image-projet {
+    width: 100%;
   }
   h1 {
     font-size: 30px;

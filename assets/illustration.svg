@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
-  <circle cx="200" cy="200" r="190" fill="#1e1b4b"/>
-  <circle cx="200" cy="200" r="150" fill="#4f46e5"/>
-  <text x="200" y="82" fill="#f97316" font-family="monospace" font-size="38" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
-  <circle cx="200" cy="168" r="56" fill="#faf9f6"/>
-  <path d="M104 332c15-52 52-80 96-80s81 28 96 80" fill="#faf9f6"/>
-  <text x="200" y="378" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">ME</text>
+  <circle cx="200" cy="200" r="190" fill="#1f3d2b"/>
+  <circle cx="200" cy="200" r="150" fill="#2f6b4f"/>
+  <text x="200" y="82" fill="#c99a5c" font-family="monospace" font-size="38" font-weight="bold" text-anchor="middle">&lt;/&gt;</text>
+  <circle cx="200" cy="168" r="56" fill="#f4efe6"/>
+  <path d="M104 332c15-52 52-80 96-80s81 28 96 80" fill="#f4efe6"/>
+  <text x="200" y="378" fill="#f4efe6" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">ME</text>
 </svg>
