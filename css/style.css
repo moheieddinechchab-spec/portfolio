@@ -65,8 +65,9 @@ h3 {
 }
 
 /* Barre de navigation beige : nom a gauche, menu en etiquettes */
-header {
+header.navbar {
   display: flex;
+  flex-wrap: nowrap;
   justify-content: space-between;
   align-items: center;
   gap: 20px;
@@ -95,6 +96,11 @@ body.sombre .logo {
   display: flex;
   align-items: center;
   gap: 20px;
+  margin-left: auto;
+}
+
+header .navbar-nav {
+  flex-direction: row;
 }
 
 header nav ul {
@@ -449,6 +455,11 @@ footer a:hover {
   display: flex;
   align-items: center;
   gap: 20px;
+  margin-left: auto;
+}
+
+header .navbar-nav {
+  flex-direction: row;
 }
 
 header nav ul {
