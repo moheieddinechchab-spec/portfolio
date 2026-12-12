@@ -1,4 +1,4 @@
-# Portfolio de Moheiedine Ech-Chab
+# Portfolio de Moheieddine Ech-Chab
 
 Portfolio personnel réalisé dans le cadre du module Développement web Front-End (ECE Paris, Bachelor Intelligence artificielle, GR1).
 
@@ -23,4 +23,4 @@ Portfolio personnel réalisé dans le cadre du module Développement web Front-E
 
 ## Auteur
 
-Moheiedine Ech-Chab, étudiant à l'ECE Paris, Bachelor Intelligence artificielle, groupe GR1.
+Moheieddine Ech-Chab, étudiant à l'ECE Paris, Bachelor Intelligence artificielle, groupe GR1.
