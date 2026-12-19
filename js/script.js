@@ -1,4 +1,3 @@
-// Bouton mode sombre : une seule interaction, avec les notions vues en cours
 const bouton = document.querySelector("#bouton-theme");
 
 function changerTheme() {
